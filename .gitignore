@@ -1,0 +1,20 @@
+# Local Environment Keys & Credentials
+.env
+*.env
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# Local Databases (Crucial: Do not push large local vector collections)
+vector_db/
+preprocessed_db/
+
+# IDE and System Caches
+.vscode/
+.idea/
+.DS_Store
+*.ipynb_checkpoints/
